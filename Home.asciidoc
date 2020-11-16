@@ -1,0 +1,3 @@
+Welcome to the SearchTool wiki!
+
+Project created to perform searching and display of images using third party APIs
